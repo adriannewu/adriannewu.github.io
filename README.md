@@ -1,8 +1,6 @@
-<!--- ctrl+shift+M to preview file in Atom -->
-
 # adriannewu.com
 
-This is the repository of my [personal site](https://adriannewu.github.io/).
+This is the repository of [my personal site](https://adriannewu.github.io/).
 
 ## Credits
 
