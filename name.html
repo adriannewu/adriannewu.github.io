@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   Please direct complaints, feedback, and/or suggestions to
-  hi@********wu.com (replace the asterisks with my first name,
+  hello@********wu.com (replace the asterisks with my first name,
   and check the address bar if you aren't sure).
 
   Copyright (C) 2023 Adrianne Wu
@@ -16,8 +16,7 @@
     <meta name="description" content="Name – Adrianne Wu">
     <title>Name – Adrianne Wu</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="https://adriannewu.com/style.css" type="text/css">
-    <!-- For local testing, remove "https://adriannewu.com/", then add back before commit! -->
+    <link rel="stylesheet" href="style.css" type="text/css">
     <style>
       a {
         border-bottom: 1px solid #B7B7B7;
@@ -29,42 +28,6 @@
         border-bottom: 1px solid #C8C8C8;
         transition: 0.5s;
       }
-
-      /*
-        Begin CSS for external link icons modified from Stack Overflow answer by Brigand (posted 2013-08-11)
-        Title: How can I style external links like Wikipedia?
-        Author: https://stackoverflow.com/users/1074592/brigand
-        Source: https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia
-        License: CC BY-SA 3.0 https://stackoverflow.com/help/licensing
-        Modification(s): Changed links and :after attribute values
-      */
-
-      a[href^="https://"]::after, a[href^="http://"]::after, a[href^="//"]:after {
-        content: '';
-        width: 0.5em;
-        height: 0.5em;
-        margin-left: 5px;
-        margin-right: 3px;
-        /*
-          Modified from SVG by OOjs UI Team and other contributors (copyright 2011–2017)
-          Title: File:OOjs UI icon external-link-ltr-invert.svg
-          Author: https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt
-          Source: https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_external-link-ltr-invert.svg
-          License: Expat/MIT License https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/LICENSE-MIT
-          Modification(s): Changed fill color
-        */
-        background-image: url(icons/external_link.svg);
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: contain;
-        display: inline-block;
-      }
-
-      a[href^="https://adriannewu.com/"]::after, a[href^="http://adriannewu.com/"]::after, a[href^="//adriannewu.com/"]:after {
-        display: none!important;
-      }
-
-      /* End CSS for external link icons modified from https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia */
 
       figure {
         margin-left: 0;
@@ -164,7 +127,7 @@
       }
     </style>
   </head>
-  <body class="text">
+  <body class="text ext-links">
     <header>
       <h1 id="name">Name</h1>
     </header>
@@ -189,7 +152,7 @@
       <!-- <p>I&rsquo;ve included more information about the <a href="#pronunciation">pronunciation</a> and <a href="#spelling">spelling</a> of my name below.</p> -->
     </section>
     <section>
-  		<h2 id="pronunciation">Pronunciation</h2>
+      <h2 id="pronunciation">Pronunciation</h2>
       <p style="margin-bottom: 1.5em;">I strongly prefer for people to adapt my name to the sounds of their own language and accent (e.g., if you&rsquo;re speaking in Mandarin, you can pronounce my first name as <code>ādélǐān</code>).
       In English, both provided pronunciations of my first name are equally fine, though I usually say <code>AY-dree-ən</code>.
       Please pronounce my surname as <code>WOO</code> in spoken English&nbsp;&mdash;&nbsp;if you&rsquo;re a Mandarin speaker, you may pronounce it as <code>wú</code> (<span class="lmsans">吳</span>), though I personally don&rsquo;t do so when speaking in English.</p>
@@ -213,25 +176,25 @@
           <tr>
             <td rowspan="2">Adrianne</td>
             <td><code>/ˈeɪd͡ʒɹiːən/</code></td>
-            <td><figure><video controls width="220" height="40">
+            <td><figure><audio controls>
               <source src="https://adriannewu.com/audio/adrianne-0.85x.ogg" type="audio/ogg">
               <p>Download audio as <a href="https://adriannewu.com/audio/adrianne-0.85x.ogg" target="_blank" rel="noopener">.ogg</a> file.</p>
-            </video><figcaption><code>AY-dree-ən</code></figcaption></figure></td>
+            </audio><figcaption><code>AY-dree-ən</code></figcaption></figure></td>
           </tr>
           <tr>
             <td><code>/eɪd͡ʒɹiːˈæn/</code> (<span title="alternative"><em>alt.</em></span>)</td>
-            <td><figure><video controls width="220" height="40">
+            <td><figure><audio controls>
               <source src="https://adriannewu.com/audio/adrianne_alt-0.85x.ogg" type="audio/ogg">
               <p>Download audio as <a href="https://adriannewu.com/audio/adrianne_alt-0.85x.ogg" target="_blank" rel="noopener">.ogg</a> file.</p>
-            </video><figcaption><code>ay-dree-AN</code></figcaption></figure></td>
+            </audio><figcaption><code>ay-dree-AN</code></figcaption></figure></td>
           </tr>
           <tr>
             <td>Wu</td>
             <td><code>/wuː/</code></td>
-            <td><figure><video controls width="220" height="40">
+            <td><figure><audio controls>
               <source src="https://adriannewu.com/audio/wu-0.85x.ogg" type="audio/ogg">
               <p>Download audio as <a href="https://adriannewu.com/audio/wu-0.85x.ogg" target="_blank" rel="noopener">.ogg</a> file.</p>
-            </video><figcaption><code>WOO</code></figcaption></figure></td>
+            </audio><figcaption><code>WOO</code></figcaption></figure></td>
           </tr>
         </tbody>
       </table></div>

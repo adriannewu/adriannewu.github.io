@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   Please direct complaints, feedback, and/or suggestions to
-  hi@********wu.com (replace the asterisks with my first name,
+  hello@********wu.com (replace the asterisks with my first name,
   and check the address bar if you aren't sure).
 
   Copyright (C) 2023 Adrianne Wu
@@ -16,8 +16,7 @@
     <meta name="description" content="Symbols – Adrianne Wu">
     <title>Symbols – Adrianne Wu</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="https://adriannewu.com/style.css" type="text/css">
-    <!-- For local testing, remove "https://adriannewu.com/", then add back before commit! -->
+    <link rel="stylesheet" href="style.css" type="text/css">
     <style>
       a {
         border-bottom: 1px solid #B7B7B7;
@@ -29,42 +28,6 @@
         border-bottom: 1px solid #C8C8C8;
         transition: 0.5s;
       }
-
-      /*
-        Begin CSS for external link icons modified from Stack Overflow answer by Brigand (posted 2013-08-11)
-        Title: How can I style external links like Wikipedia?
-        Author: https://stackoverflow.com/users/1074592/brigand
-        Source: https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia
-        License: CC BY-SA 3.0 https://stackoverflow.com/help/licensing
-        Modification(s): Changed links and :after attribute values
-      */
-
-      a[href^="https://"]::after, a[href^="http://"]::after, a[href^="//"]:after {
-        content: '';
-        width: 0.5em;
-        height: 0.5em;
-        margin-left: 5px;
-        margin-right: 3px;
-        /*
-          Modified from SVG by OOjs UI Team and other contributors (copyright 2011–2017)
-          Title: File:OOjs UI icon external-link-ltr-invert.svg
-          Author: https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt
-          Source: https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_external-link-ltr-invert.svg
-          License: Expat/MIT License https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/LICENSE-MIT
-          Modification(s): Changed fill color
-        */
-        background-image: url(icons/external_link.svg);
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: contain;
-        display: inline-block;
-      }
-
-      a[href^="https://adriannewu.com/"]::after, a[href^="http://adriannewu.com/"]::after, a[href^="//adriannewu.com/"]:after {
-        display: none!important;
-      }
-
-      /* End CSS for external link icons modified from https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia */
 
       figure {
         margin-left: 0;
@@ -102,7 +65,9 @@
         transition: 0.5s;
       }
 
-      /* @media (min-width: 850px) and (orientation: landscape) { */
+      table { display: block; overflow-x: auto; }
+
+      @media (min-width: 850px) and (orientation: landscape) {
         table {
           border-collapse: collapse;
           text-align: left;
@@ -154,7 +119,7 @@
     <header>
       <h1 id="symbols">Symbols</h1>
     </header>
-    <p style="margin-bottom: 2.5em;">Information on this page, which is not optimized for mobile devices, is for personal reference. It is not meant to be an exhaustive list and may be out-of-date or incorrect due to human error. If you see a mistake, feel free to <a href="https://adriannewu.com/#email" target="_blank" rel="noopener">email me</a>.</p>
+    <p style="margin-bottom: 2.5em;">Information on this page (which is not optimized for mobile devices) is for personal reference. It is not meant to be an exhaustive list and may be out-of-date or incorrect due to human error. If you see a mistake, feel free to <a href="https://adriannewu.com/#email" target="_blank" rel="noopener">email me</a>.</p>
     <nav>
       <div id="toc">
         <span style="font-weight: 700;">Contents</span>
@@ -788,7 +753,7 @@
             <td>T</td>
             <td>20th letter</td>
             <td><code>U+00054</code></td>
-            <td><code>&amp;845;</code></td>
+            <td><code>&amp;#84;</code></td>
           </tr>
           <tr>
             <td>U</td>

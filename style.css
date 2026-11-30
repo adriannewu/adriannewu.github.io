@@ -46,6 +46,45 @@
   font-display: swap;
 }
 
+
+/* License information: https://adriannewu.com/fonts/LMSans-GFL.txt */
+
+@font-face {
+  font-family: 'LMSans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/lmsans/lmsans10-regular.woff2') format('woff2'),
+       url('fonts/lmsans/lmsans10-regular.woff') format('woff');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LMSans';
+  font-style: italic;
+  font-weight: 400;
+  src: url('fonts/lmsans/lmsans10-oblique.woff2') format('woff2'),
+       url('fonts/lmsans/lmsans10-oblique.woff') format('woff');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LMSans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/lmsans/lmsans10-bold.woff2') format('woff2'),
+       url('fonts/lmsans/lmsans10-bold.woff') format('woff');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LMSans';
+  font-style: italic;
+  font-weight: 700;
+  src: url('fonts/lmsans/lmsans-boldoblique.woff2') format('woff2'),
+       url('fonts/lmsans/lmsans10-boldoblique.woff') format('woff');
+  font-display: swap;
+} 
+
 /* License information: https://adriannewu.com/fonts/ProzaLibre-OFL.txt */
 
 @font-face {
@@ -60,7 +99,8 @@
   font-family: 'ProzaLibre';
   font-style: italic;
   font-weight: 300;
-  src: url('fonts/prozalibre/ProzaLibre-LightItalic.ttf') format('ttf');
+  src: url('fonts/prozalibre/ProzaLibre-LightItalic.ttf') format('ttf'),
+       url('fonts/prozalibre/ProzaLibre-LightItalic.woff2') format('woff2');;
   font-display: swap;
 }
 
@@ -68,7 +108,8 @@
   font-family: 'ProzaLibre';
   font-style: normal;
   font-weight: 400;
-  src: url('fonts/prozalibre/ProzaLibre-Regular.ttf') format('ttf');
+  src: url('fonts/prozalibre/ProzaLibre-Regular.ttf') format('ttf'),
+       url('fonts/prozalibre/ProzaLibre-Regular.woff2') format('woff2');
   font-display: swap;
 }
 
@@ -76,7 +117,8 @@
   font-family: 'ProzaLibre';
   font-style: italic;
   font-weight: 400;
-  src: url('fonts/prozalibre/ProzaLibre-Italic.ttf') format('ttf');
+  src: url('fonts/prozalibre/ProzaLibre-Italic.ttf') format('ttf'),
+       url('fonts/prozalibre/ProzaLibre-Italic.woff2') format('woff2');
   font-display: swap;
 }
 
@@ -84,7 +126,8 @@
   font-family: 'ProzaLibre';
   font-style: normal;
   font-weight: 700;
-  src: url('fonts/prozalibre/ProzaLibre-Bold.ttf') format('ttf');
+  src: url('fonts/prozalibre/ProzaLibre-Bold.ttf') format('ttf'),
+       url('fonts/prozalibre/ProzaLibre-Bold.woff2') format('woff2');
   font-display: swap;
 }
 
@@ -92,50 +135,17 @@
   font-family: 'ProzaLibre';
   font-style: italic;
   font-weight: 700;
-  src: url('fonts/prozalibre/ProzaLibre-BoldItalic.ttf') format('ttf');
+  src: url('fonts/prozalibre/ProzaLibre-BoldItalic.ttf') format('ttf'),
+       url('fonts/prozalibre/ProzaLibre-BoldItalic.woff2') format('woff2');
   font-display: swap;
 }
-
-/* License information: https://adriannewu.com/fonts/LMSans-GFL.txt
-
-@font-face {
-  font-family: 'LMSans';
-  font-style: normal;
-  font-weight: 400;
-  src: url('fonts/lmsans/lmsans10-regular.woff') format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'LMSans';
-  font-style: italic;
-  font-weight: 400;
-  src: url('fonts/lmsans/lmsans10-oblique.woff') format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'LMSans';
-  font-style: normal;
-  font-weight: 700;
-  src: url('fonts/lmsans/lmsans10-bold.woff') format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'LMSans';
-  font-style: italic;
-  font-weight: 700;
-  src: url('fonts/lmsans/lmsans-boldoblique.woff') format('woff');
-  font-display: swap;
-} */
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: 'Proza Libre', sans-serif;
+  font-family: 'LMSans', sans-serif;
   font-size: calc(12px + 0.5vw);
   font-weight: 400;
   line-height: 1.5;
@@ -145,16 +155,16 @@ body {
 }
 
 a {
-  color: #B7B7B7!important;
-  text-decoration: none!important;
+  color: #B7B7B7;
+  text-decoration: none;
   transition: 0.5s;
 }
 
 a:hover {
-  color: #C8C8C8!important;
-  text-decoration: none!important;
+  color: #C8C8C8;
+  text-decoration: none;
   border-bottom: 1px solid #C8C8C8;
-  transition: 0.5s;
+  transition: 0.2s;
 }
 
 code, pre {
@@ -169,7 +179,7 @@ figure {
 }
 
 header {
-  font-family: 'Proza Libre', sans-serif;
+  font-family: 'LMSans', sans-serif;
 }
 
 h1 {
@@ -198,18 +208,56 @@ h1 {
   font-family: 'Cormorant', serif;
 }
 
-/* .lmsans {
+.lmsans {
   font-family: 'LMSans', sans-serif;
-} */
+}
 
 .proza {
-  font-family: 'Proza Libre', sans-serif;
+  font-family: 'ProzaLibre', sans-serif;
 }
 
 .stress {
   font-weight: 700;
   text-decoration: underline;
 }
+
+.center-heading {
+  text-align: center;
+}
+
+/* Begin CSS for external link icons modified from Stack Overflow answer by Brigand (posted 2013-08-11)
+   Title: How can I style external links like Wikipedia?
+   Author: https://stackoverflow.com/users/1074592/brigand
+   Source: https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia
+   License: CC BY-SA 3.0 https://stackoverflow.com/help/licensing
+   Modification(s): Changed links and :after attribute values, and added .ext-links so only opt-in pages show icons */
+
+      .ext-links a[href^="https://"]::after, .ext-links a[href^="http://"]::after, .ext-links a[href^="//"]:after {
+        content: '';
+        width: 0.5em;
+        height: 0.5em;
+        margin-left: 5px;
+        margin-right: 3px;
+        /*
+          Modified from SVG by OOjs UI Team and other contributors (copyright 2011–2017)
+          Title: File:OOjs UI icon external-link-ltr-invert.svg
+          Author: https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/AUTHORS.txt
+          Source: https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_external-link-ltr-invert.svg
+          License: Expat/MIT License https://phabricator.wikimedia.org/diffusion/GOJU/browse/master/LICENSE-MIT
+          Modification(s): Changed fill color
+        */
+        background-image: url(icons/external_link.svg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        display: inline-block;
+      }
+
+      .ext-links a[href^="https://adriannewu.com/"]::after, .ext-links a[href^="http://adriannewu.com/"]::after, .ext-links a[href^="//adriannewu.com/"]:after {
+        display: none;
+      }
+
+/* End CSS for external link icons modified from https://stackoverflow.com/questions/18168286/how-can-i-style-external-links-like-wikipedia */
 
 /*
   Begin CSS for LaTeX logo typesetting from http://edward.oconnor.cx/2007/08/tex-poshlet
