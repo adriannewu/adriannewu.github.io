@@ -1,0 +1,25 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Adrianne Wu">
+    <meta name="description" content="Redirecting...">
+    <meta http-equiv="refresh" content="3; URL={{ page.target }}">
+    <title>{{ page.title }}</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/style.css" type="text/css">
+  </head>
+  <body class="ext-links">
+    <div class="center-height">
+      <header><h1>Redirecting...</h1></header>
+      <main>
+        <p>If you aren't redirected in the next 3 seconds,
+        please click <a href="{{ page.target }}" target="_blank" rel="noreferrer">here</a>.</p>
+        {{ content }}
+      </main>
+    </div>
+  </body>
+</html>
